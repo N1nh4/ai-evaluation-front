@@ -437,7 +437,7 @@ export default function MetricasPage() {
                       ...prev,
                       value_kind: (value as ValueKind | null) ?? null,
                       expected_boolean:
-                        value === "boolean" ? prev.expected_boolean : null,
+                        value === "boolean" ? (prev.expected_boolean ?? null) : null,
                     }))
                   }
                 >

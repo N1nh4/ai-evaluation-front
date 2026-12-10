@@ -32,7 +32,7 @@ export default function AuthLayout({
               Avaliação de IA
             </p>
             <p className="text-[11px] leading-tight text-brand-700">
-              Fiocruz ?? Plataforma de testes
+              Fiocruz ? Plataforma de testes
             </p>
           </div>
         </div>

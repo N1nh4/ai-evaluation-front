@@ -233,13 +233,13 @@ function ResultadosContent() {
                     <div className="rounded-md bg-muted/60 p-2.5">
                       <p className="mb-1 font-medium text-foreground">Saída obtida</p>
                       <p className="whitespace-pre-wrap break-words text-muted-foreground">
-                        {result.actual_output ?? "—"}
+                        {result.actual_output ?? "?"}
                       </p>
                     </div>
                     <div className="rounded-md bg-muted/60 p-2.5">
                       <p className="mb-1 font-medium text-foreground">Saída esperada</p>
                       <p className="whitespace-pre-wrap break-words text-muted-foreground">
-                        {result.expected_output ?? "—"}
+                        {result.expected_output ?? "?"}
                       </p>
                     </div>
                   </div>

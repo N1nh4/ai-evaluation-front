@@ -156,15 +156,15 @@ export default function InicioPage() {
 
   const organizationName = useMemo(() => {
     const found = data.organizations.find(
-      (item) => item.id === userá.organization_id,
+      (item) => item.id === user?.organization_id,
     );
     return found?.name ?? null;
-  }, [data.organizations, userá.organization_id]);
+  }, [data.organizations, user?.organization_id]);
 
   const unitName = useMemo(() => {
-    const found = data.units.find((item) => item.id === userá.unit_id);
+    const found = data.units.find((item) => item.id === user?.unit_id);
     return found?.name ?? null;
-  }, [data.units, userá.unit_id]);
+  }, [data.units, user?.unit_id]);
 
   const stats: Array<{
     label: string;
@@ -240,7 +240,7 @@ export default function InicioPage() {
 
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {loading
-          ?? Array.from({ length: 8 }).map((_, index) => (
+          ? Array.from({ length: 8 }).map((_, index) => (
               <Card key={index} className="gap-3">
                 <CardContent>
                   <Skeleton className="size-9 rounded-lg" />

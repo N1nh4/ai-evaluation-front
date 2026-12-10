@@ -108,7 +108,7 @@ export default function PerfilPage() {
                   loading ? (
                     <Skeleton className="h-4 w-32" />
                   ) : (
-                    (organizationName ?? shortId(userá.organization_id, 10))
+                    (organizationName ?? shortId(user?.organization_id, 10))
                   )
                 }
               />
@@ -118,7 +118,7 @@ export default function PerfilPage() {
                   loading ? (
                     <Skeleton className="h-4 w-32" />
                   ) : (
-                    (unitName ?? shortId(userá.unit_id, 10))
+                    (unitName ?? shortId(user?.unit_id, 10))
                   )
                 }
               />
@@ -126,7 +126,7 @@ export default function PerfilPage() {
                 label="Papel"
                 value={isAdmin ? "Administrador" : "Usuário"}
               />
-              <InfoRow label="Criado em" value={formatDateTime(userá.created_at)} />
+              <InfoRow label="Criado em" value={formatDateTime(user?.created_at)} />
               <InfoRow
                 label="Identificador"
                 value={<span className="font-mono text-xs">{user?.id}</span>}
